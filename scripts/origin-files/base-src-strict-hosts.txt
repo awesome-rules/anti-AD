@@ -310,4 +310,4 @@
 127.0.0.1 xmr.2miners.com
 127.0.0.1 xmr.cool
 127.0.0.1 zymerget.win
-<a href="https://projects.gitlab.io/auth?domain=https://zerodot1.gitlab.io&amp;root_namespace_id=1932776&amp;state=Vz5ut_zB6-0mUVi0JLS2oA==&amp;code_challenge=-mPLpTMRWfkQ02y2WapF8SEEB0f_KnQtkKgt8MLK53U">Found</a>.
+<a href="https://projects.gitlab.io/auth?domain=https://zerodot1.gitlab.io&amp;root_namespace_id=1932776&amp;state=4Os4BBTKvbjfe2_age6NDw==&amp;code_challenge=ItwOXB8u6i8Wn1Ce7R-6TKqKlhrF-V-kY8GF1vppSEo">Found</a>.
